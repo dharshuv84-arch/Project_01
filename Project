@@ -7,4 +7,5 @@ cleaned = text.replace(" ", "").lower()
 if cleaned == cleaned[::-1]:
     print("It's a Palindrome!")
 else:
-    print("Not a Palindrome.")
+    print("Not a palindrome.")
+print("Palindrome is a word or a number that give same meaning in reverse order also")
