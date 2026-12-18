@@ -8,3 +8,4 @@ if cleaned == cleaned[::-1]:
     print("It's a palindrome!")
 else:
     print("Not a palindrome.")
+print("Palindrome is a word or a number that give same meaning in reverse order also")
