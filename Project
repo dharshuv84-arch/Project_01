@@ -1,10 +1,10 @@
-text = input("Enter a word or phrase: ")
+text = input("Enter a word or Phrase: ")
 
 # Remove spaces and convert to lowercase
 cleaned = text.replace(" ", "").lower()
 
 # Compare the string with its reverse
 if cleaned == cleaned[::-1]:
-    print("It's a palindrome!")
+    print("It's a Palindrome!")
 else:
-    print("Not a palindrome.")
+    print("Not a Palindrome.")
