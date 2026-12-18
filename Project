@@ -5,7 +5,7 @@ cleaned = text.replace(" ", "").lower()
 
 # Compare the string with its reverse
 if cleaned == cleaned[::-1]:
-    print("It's a palindrome!")
+    print("It's a palin!")//this line is modified
 else:
     print("Not a palindrome.")
-print("Palindrome is a word or a number that give same meaning in reverse order also")
+print("Palindrome is a word or a number that give same meaning in reverse order also")//edited by Dhilip
