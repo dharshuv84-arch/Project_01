@@ -5,6 +5,9 @@ cleaned = text.replace(" ", "").lower()
 
 # Compare the string with its reverse
 if cleaned == cleaned[::-1]:
+    print("It's a Palindrome!")
+else:
+    print("Not a Palindrome.")
     print("It's a palin!")//this line is modified
 else:
     print("Not a palindrome.")
